@@ -1,1 +1,70 @@
-<h1>Halo, saya Fathi!</h1><p>Ini website pertama saya.</p>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ujian Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Halaman 1: isi nama -->
+<section id="layar-awal" class="kartu">
+  <h1 id="judul">Ujian Online</h1>
+  <p class="info" id="info-ujian"></p>
+  <label>Nama lengkap <input id="nama" autocomplete="off"></label>
+  <label>Kelas <input id="kelas" autocomplete="off"></label>
+  <div class="aturan">
+    <b>Aturan:</b>
+    <ul>
+      <li>Jangan pindah tab, buka aplikasi lain, atau kunci layar.</li>
+      <li>Setiap keluar dari halaman ujian dicatat sebagai pelanggaran.</li>
+      <li id="aturan-batas"></li>
+    </ul>
+  </div>
+  <p id="pesan-awal" class="pesan"></p>
+  <button id="tombol-mulai">Mulai Ujian</button>
+</section>
+
+<!-- Halaman 2: soal -->
+<section id="layar-soal" class="tersembunyi">
+  <div id="bar-atas">
+    <span id="nomor"></span>
+    <span id="pelanggaran">Pelanggaran: 0</span>
+    <span id="waktu">00:00</span>
+  </div>
+  <div class="kartu">
+    <p id="teks-soal"></p>
+    <div id="daftar-pilihan"></div>
+  </div>
+  <div id="navigasi">
+    <button id="tombol-sebelum" class="sekunder">‹ Sebelumnya</button>
+    <button id="tombol-lanjut">Berikutnya ›</button>
+  </div>
+  <div id="kotak-nomor"></div>
+  <button id="tombol-selesai" class="bahaya">Selesai &amp; Kumpulkan</button>
+</section>
+
+<!-- Halaman 3: hasil -->
+<section id="layar-hasil" class="kartu tersembunyi">
+  <h1>Ujian Selesai</h1>
+  <p id="hasil-nama"></p>
+  <div id="nilai">0</div>
+  <p id="hasil-detail"></p>
+  <p id="hasil-pelanggaran"></p>
+  <p class="info">Tunjukkan layar ini ke guru.</p>
+</section>
+
+<!-- Peringatan saat keluar tab -->
+<div id="peringatan" class="tersembunyi">
+  <div class="kartu">
+    <h2>⚠️ Peringatan!</h2>
+    <p id="teks-peringatan"></p>
+    <button id="tombol-kembali">Kembali ke Ujian</button>
+  </div>
+</div>
+
+<script src="soal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
